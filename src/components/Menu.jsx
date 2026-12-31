@@ -123,7 +123,7 @@ export default function Menu({ activeNav = 'home', onNavClick }) {
         height: 44,
         borderRadius: '8px',
         overflow: 'hidden',
-        bgcolor: item.active ? '#F6ECE0' : 'transparent',
+        // bgcolor: item.active ? '#F6ECE0' : 'transparent',
         color: item.active ? '#2A2118' : '#7A6C5D',
         '&:hover': {
           bgcolor: '#F6ECE0',

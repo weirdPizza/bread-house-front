@@ -1021,10 +1021,7 @@ export default function Feed({ activeNav = 'home', onChangeNav }) {
                   }}
                 >
                   <Typography sx={{ fontSize: 14, fontWeight: 700, color: '#2A2118' }}>
-                    댓글 {detailPost.comments.length}
-                  </Typography>
-                  <Typography sx={{ fontSize: 11.5, color: '#7A6C5D' }}>
-                    피드백 환영
+                    댓글
                   </Typography>
                 </Box>
 
